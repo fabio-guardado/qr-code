@@ -1,0 +1,1 @@
+https://fabio-guardado.github.io/qr-code/ 
